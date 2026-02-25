@@ -44,24 +44,39 @@ h2 {
     justify-content: center;
     gap: 20px;
     margin: 20px 0;
-    animation:scaleUpDown 3s infinite ease-in-out;
 }
 
 .featured img {
-    width: 50%;
+    width: 45%;
     height: auto;
     box-shadow:1px 1px 5px rgba(0,0,0,0.3);
+    animation:scaleUpDown 3s infinite ease-in-out, spinIn 1s ease-out;
+}
+
+@keyframes spinIn {
+    0% {
+        transform: rotate(0deg) scale(0);
+        opacity: 0;
+    }
+    100% {
+        transform: rotate(1800deg) scale(1);
+        opacity: 1;
+    }
 }
 
 @keyframes scaleUpDown {
     0% {
         transform: scale(1);
+        box-shadow: 0 0 50px 20px rgba(0,0,0,0.8);
     }
     50% {
-        transform: scale(1.1);
+        transform: scale(1.07);
+        box-shadow: 0 0 50px rgba(0,0,0,0.5);
+
     }
     100% {
         transform: scale(1);
+        box-shadow: 0 0 50px 20px rgba(0,0,0,0.8);
     }
 }
 
